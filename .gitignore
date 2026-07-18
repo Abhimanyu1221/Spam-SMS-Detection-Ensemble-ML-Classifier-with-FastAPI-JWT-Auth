@@ -1,0 +1,20 @@
+# Environment / secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.egg-info/
+
+# Generated model artifacts — regenerated locally via `python -m app.ml.train`
+app/artifacts/
+
+# Database
+*.db
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
